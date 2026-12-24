@@ -8,11 +8,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: pr5
+          ref: pr6
           token: ${{ github.token }}
       - run: |
           git config user.name notes
           git config user.email notes@example.com
-          echo workflowpush >> pr5file.txt
+          echo workflowpush >> pr6file.txt
           git commit -am "workflow push"
-          git push origin HEAD:pr5
+          git push origin HEAD:pr6
